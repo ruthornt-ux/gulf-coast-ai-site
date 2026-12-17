@@ -1,0 +1,26 @@
+# Gulf Coast AI Assistants
+
+> Gulf Coast AI Assistants is an AI appointment keeper for salons, barbershops, spas and other appointment-based businesses in Pensacola, Florida. It answers every call, books, reminds, reschedules and fills cancellations, 24/7.
+
+## What it does
+
+- A small team of AI agents shares one client record: the Front Desk answers calls and texts 24/7 in English or Spanish; the Booker books directly on your calendar; Follow-Up sends confirmations, reminders and rescheduling by text; Win-Back reaches clients gone 90+ days; Review & Social asks happy clients for reviews and posts 3 social posts a week.
+- Works with the booking system you already use: Square, Vagaro, GlossGenius, Fresha, or a plain calendar. No switch required.
+- Staff-first option: your team answers first during shop hours; the AI steps in only when nobody answers, and always answers after hours.
+
+## Pricing
+
+- Single — $199/month: the Front Desk agent only.
+- Team — $349/month: Front Desk plus Booker and Follow-Up.
+- Full Team — $497/month: all five agents, including Win-Back and Review & Social.
+- Setup is free for the first 3 businesses (a $750 value).
+
+## FAQ
+
+- See the "Questions owners ask" section on the homepage: https://gulfcoastaiassistants.com/
+
+## Contact
+
+- Phone/text: (678) 414-3581
+- Website: https://gulfcoastaiassistants.com/
+- Location: Pensacola, Florida
